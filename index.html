@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System - Interactive 3D</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="info">
+      <h1>Solar System</h1>
+      <div id="controls-info">
+        <p><strong>Controls:</strong></p>
+        <p>🖱️ Left Click + Drag: Rotate view</p>
+        <p>🖱️ Right Click + Drag: Pan view</p>
+        <p>🔍 Scroll: Zoom in/out</p>
+        <p>👆 Click Planet: Zoom to planet</p>
+        <p>🌌 Toggle: Outer/Close view</p>
+        <p>🔄 Auto-rotation: Planets orbit automatically</p>
+      </div>
+      <div id="planet-info">
+        <p>Planet names are visible on each planet</p>
+        <p style="margin-top: 5px; font-size: 11px;">Hover for detailed information</p>
+      </div>
+    </div>
+    <div id="planet-buttons">
+      <p style="font-weight: bold; margin-bottom: 10px; color: #333;">Zoom to Planet:</p>
+    </div>
+    <div id="view-toggle">
+      <label class="toggle-switch">
+        <input type="checkbox" id="outer-view-toggle" checked>
+        <span class="toggle-slider"></span>
+        <span class="toggle-label">Outer View</span>
+      </label>
+    </div>
+    <canvas id="canvas"></canvas>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
+
